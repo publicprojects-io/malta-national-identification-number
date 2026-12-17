@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identification Number (Malta)"
 identifier: malta-national-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -125,5 +125,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `malta-national-identification-number` of `generator/defs/malta-national-identification-number/defs/rust.rs` in the Rust
+The reference implementation is section `malta-national-identification-number` of `malta-national-identification-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`malta-national-identification-number`](https://github.com/publicprojects-io/malta-national-identification-number/tree/main/implementations/rust).

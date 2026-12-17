@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (Malta)"
 identifier: malta-national-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number — Numru tal-Identità |
 | Country | Malta, ISO 3166 code `MT` |
 | Slug | `malta-national-identification-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`malta-national-identification-number`](https://github.com/publicprojects-io/malta-national-identification-number/tree/main/implementations/rust) (Rust) |
 

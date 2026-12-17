@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::malta_nation
 include(FetchContent)
 FetchContent_Declare(malta_national_identification_number
   GIT_REPOSITORY https://github.com/publicprojects-io/malta-national-identification-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(malta_national_identification_number)
 target_link_libraries(your_target PRIVATE publicprojects::malta_national_identification_number)
