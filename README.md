@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/malta-national-identification-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/malta-national-identification-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/malta-national-identification-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identification number — Malta](https://en.wikipedia.org/wiki/National_identification_number#Malta)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`malta-national-identification-number-c`](malta-national-identification-number-c/) | [README](malta-national-identification-number-c/README.md) | [spec](malta-national-identification-number-c/spec/index.md) |
-| C++ | [`malta-national-identification-number-cpp`](malta-national-identification-number-cpp/) | [README](malta-national-identification-number-cpp/README.md) | [spec](malta-national-identification-number-cpp/spec/index.md) |
-| C# | [`malta-national-identification-number-csharp`](malta-national-identification-number-csharp/) | [README](malta-national-identification-number-csharp/README.md) | [spec](malta-national-identification-number-csharp/spec/index.md) |
-| Elixir | [`malta-national-identification-number-elixir`](malta-national-identification-number-elixir/) | [README](malta-national-identification-number-elixir/README.md) | [spec](malta-national-identification-number-elixir/spec/index.md) |
-| Go | [`malta-national-identification-number-go`](malta-national-identification-number-go/) | [README](malta-national-identification-number-go/README.md) | [spec](malta-national-identification-number-go/spec/index.md) |
-| Java | [`malta-national-identification-number-java`](malta-national-identification-number-java/) | [README](malta-national-identification-number-java/README.md) | [spec](malta-national-identification-number-java/spec/index.md) |
-| JavaScript | [`malta-national-identification-number-javascript`](malta-national-identification-number-javascript/) | [README](malta-national-identification-number-javascript/README.md) | [spec](malta-national-identification-number-javascript/spec/index.md) |
-| Kotlin | [`malta-national-identification-number-kotlin`](malta-national-identification-number-kotlin/) | [README](malta-national-identification-number-kotlin/README.md) | [spec](malta-national-identification-number-kotlin/spec/index.md) |
-| PHP | [`malta-national-identification-number-php`](malta-national-identification-number-php/) | [README](malta-national-identification-number-php/README.md) | [spec](malta-national-identification-number-php/spec/index.md) |
-| Python | [`malta-national-identification-number-python`](malta-national-identification-number-python/) | [README](malta-national-identification-number-python/README.md) | [spec](malta-national-identification-number-python/spec/index.md) |
-| Ruby | [`malta-national-identification-number-ruby`](malta-national-identification-number-ruby/) | [README](malta-national-identification-number-ruby/README.md) | [spec](malta-national-identification-number-ruby/spec/index.md) |
-| Rust | [`malta-national-identification-number-rust`](malta-national-identification-number-rust/) | [README](malta-national-identification-number-rust/README.md) | [spec](malta-national-identification-number-rust/spec/index.md) |
-| Swift | [`malta-national-identification-number-swift`](malta-national-identification-number-swift/) | [README](malta-national-identification-number-swift/README.md) | [spec](malta-national-identification-number-swift/spec/index.md) |
-| TypeScript | [`malta-national-identification-number-typescript`](malta-national-identification-number-typescript/) | [README](malta-national-identification-number-typescript/README.md) | [spec](malta-national-identification-number-typescript/spec/index.md) |
-| Zig | [`malta-national-identification-number-zig`](malta-national-identification-number-zig/) | [README](malta-national-identification-number-zig/README.md) | [spec](malta-national-identification-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/malta-national-identification-number`](https://github.com/publicprojects-io/malta-national-identification-number),
+administered by the `publicprojects-io/malta-national-identification-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

@@ -1,0 +1,45 @@
+{
+  "identifier": "malta-national-identification-number",
+  "crate": "malta-national-identification-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "0123456M",
+      "expected": "Ok",
+      "compact": "0123456M"
+    },
+    {
+      "id": "TV-2",
+      "input": "0123456",
+      "expected": "Length",
+      "compact": "0123456"
+    },
+    {
+      "id": "TV-3",
+      "input": "A123456M",
+      "expected": "Structure",
+      "compact": "A123456M"
+    },
+    {
+      "id": "TV-4",
+      "input": "§123456M",
+      "expected": "Characters",
+      "compact": "§123456M"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "0123456M",
+      "compact": "0123456M"
+    }
+  ]
+}
